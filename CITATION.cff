@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this data, please cite it as below."
+title: "HIPAA Toolkit — Open Reference Data for HIPAA Compliance"
+abstract: >
+  Structured, citable HIPAA reference data: glossary of 203 terms,
+  40+ acronyms, the 18 PHI identifiers, 50-state breach notification
+  quick reference, and pointer to a live healthcare-breach dataset.
+authors:
+  - family-names: "Patient Protect LLC"
+    affiliation: "Patient Protect"
+    website: "https://patient-protect.com"
+license: CC-BY-4.0
+url: "https://patient-protect.com"
+keywords:
+  - HIPAA
+  - healthcare compliance
+  - PHI
+  - data breach
+  - business associate agreement
+  - HIPAA glossary
+  - HIPAA reference
+type: dataset

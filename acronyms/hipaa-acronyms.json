@@ -1,0 +1,69 @@
+{
+  "name": "HIPAA Acronyms Reference",
+  "license": "CC BY 4.0",
+  "attribution": "Patient Protect — patient-protect.com/post/hipaa-acronyms-explained-2025",
+  "description": "40+ HIPAA acronyms with plain-English definitions, organized by category.",
+  "categories": {
+    "regulatory_framework": [
+      { "acronym": "HIPAA", "expansion": "Health Insurance Portability and Accountability Act", "year": 1996 },
+      { "acronym": "HITECH", "expansion": "Health Information Technology for Economic and Clinical Health Act", "year": 2009 },
+      { "acronym": "ARRA", "expansion": "American Recovery and Reinvestment Act" },
+      { "acronym": "CFR", "expansion": "Code of Federal Regulations" },
+      { "acronym": "FR", "expansion": "Federal Register" },
+      { "acronym": "NPRM", "expansion": "Notice of Proposed Rulemaking" }
+    ],
+    "data_classifications": [
+      { "acronym": "PHI", "expansion": "Protected Health Information", "definition": "Individually identifiable health information held by a covered entity or business associate, in any format." },
+      { "acronym": "ePHI", "expansion": "Electronic Protected Health Information", "definition": "PHI created, received, maintained, or transmitted in electronic form. Subject to the HIPAA Security Rule." },
+      { "acronym": "IIHI", "expansion": "Individually Identifiable Health Information", "definition": "Health information that identifies, or could reasonably identify, an individual." },
+      { "acronym": "DRS", "expansion": "Designated Record Set", "definition": "Records used to make decisions about an individual; patients have right of access to it." }
+    ],
+    "entities_and_relationships": [
+      { "acronym": "CE", "expansion": "Covered Entity", "definition": "Healthcare provider transmitting health info electronically, health plan, or healthcare clearinghouse." },
+      { "acronym": "BA", "expansion": "Business Associate", "definition": "A person or entity that performs functions involving PHI on behalf of a covered entity." },
+      { "acronym": "BAA", "expansion": "Business Associate Agreement", "definition": "Written contract required under 45 CFR §164.504(e) before a BA can receive PHI." },
+      { "acronym": "OHCA", "expansion": "Organized Health Care Arrangement", "definition": "Two or more covered entities working together that share PHI for joint operations." }
+    ],
+    "oversight_and_enforcement": [
+      { "acronym": "HHS", "expansion": "U.S. Department of Health and Human Services" },
+      { "acronym": "OCR", "expansion": "HHS Office for Civil Rights", "definition": "Primary HIPAA enforcement agency." },
+      { "acronym": "FTC", "expansion": "Federal Trade Commission", "definition": "Enforces breach notification rules for non-HIPAA-covered health-data holders." },
+      { "acronym": "DOJ", "expansion": "U.S. Department of Justice", "definition": "Prosecutes criminal HIPAA violations." },
+      { "acronym": "AG", "expansion": "State Attorneys General", "definition": "Can bring civil HIPAA enforcement actions under HITECH." },
+      { "acronym": "CMP", "expansion": "Civil Monetary Penalty" },
+      { "acronym": "CAP", "expansion": "Corrective Action Plan", "definition": "OCR-imposed remediation requirements in a resolution agreement." }
+    ],
+    "security_and_technical_standards": [
+      { "acronym": "SRA", "expansion": "Security Risk Assessment", "definition": "Required under 45 CFR §164.308(a)(1)(ii)(A). Most-cited gap in OCR enforcement." },
+      { "acronym": "MFA", "expansion": "Multi-Factor Authentication" },
+      { "acronym": "TLS", "expansion": "Transport Layer Security", "definition": "Cryptographic protocol for data in transit. TLS 1.2+ required for HIPAA compliance." },
+      { "acronym": "AES", "expansion": "Advanced Encryption Standard", "definition": "AES-128 and AES-256 are NIST-approved for encryption at rest." },
+      { "acronym": "NIST", "expansion": "National Institute of Standards and Technology", "definition": "Publishes cybersecurity guidance referenced by HHS." },
+      { "acronym": "FIPS", "expansion": "Federal Information Processing Standards", "definition": "FIPS 140-2/140-3 covers cryptographic module validation." },
+      { "acronym": "RBAC", "expansion": "Role-Based Access Control" },
+      { "acronym": "SOC", "expansion": "Service Organization Controls", "definition": "SOC 2 Type II is the audit framework most cited in BAA negotiations." },
+      { "acronym": "DLP", "expansion": "Data Loss Prevention" },
+      { "acronym": "PHI Pattern", "expansion": "Patterns matching the 18 HIPAA identifiers used in DLP rules" }
+    ],
+    "compliance_documents_and_processes": [
+      { "acronym": "NPP", "expansion": "Notice of Privacy Practices", "definition": "Document covered entities must provide patients describing PHI use, disclosure, and patient rights." },
+      { "acronym": "TPO", "expansion": "Treatment, Payment, and Healthcare Operations", "definition": "Three categories of PHI use that do not require patient authorization." },
+      { "acronym": "ROI", "expansion": "Release of Information / Records Request" },
+      { "acronym": "P&P", "expansion": "Policies and Procedures" },
+      { "acronym": "POA", "expansion": "Plan of Action" }
+    ],
+    "penalty_tiers": [
+      { "acronym": "Tier 1", "definition": "Unknowing violation — $100 to $50,000 per violation" },
+      { "acronym": "Tier 2", "definition": "Reasonable cause — $1,000 to $50,000 per violation" },
+      { "acronym": "Tier 3", "definition": "Willful neglect, corrected — $10,000 to $50,000 per violation" },
+      { "acronym": "Tier 4", "definition": "Willful neglect, uncorrected — $50,000+ per violation, up to ~$1.9M annually" }
+    ],
+    "adjacent_regulations": [
+      { "acronym": "42 CFR Part 2", "definition": "Federal substance use disorder records confidentiality regulation. Stricter than HIPAA." },
+      { "acronym": "GDPR", "expansion": "General Data Protection Regulation", "definition": "EU privacy law applicable to EU patient data." },
+      { "acronym": "CCPA", "expansion": "California Consumer Privacy Act" },
+      { "acronym": "CPRA", "expansion": "California Privacy Rights Act" },
+      { "acronym": "GINA", "expansion": "Genetic Information Nondiscrimination Act" }
+    ]
+  }
+}

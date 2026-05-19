@@ -1,0 +1,42 @@
+{
+  "name": "HIPAA 18 PHI Identifiers (Safe Harbor De-identification)",
+  "license": "CC BY 4.0",
+  "attribution": "Patient Protect — patient-protect.com/post/what-counts-as-phi-under-hipaa-in-2025",
+  "source": {
+    "regulation": "45 CFR §164.514(b)(2)",
+    "url": "https://www.ecfr.gov/current/title-45/subtitle-A/subchapter-C/part-164#164.514"
+  },
+  "description": "The 18 identifiers that must be removed from PHI for de-identification under HIPAA's Safe Harbor method. Removing all 18 from the data set permits its use and disclosure without patient authorization.",
+  "identifiers": [
+    { "id": 1, "category": "Names", "examples": ["First name", "Last name", "Middle name", "Maiden name"] },
+    { "id": 2, "category": "Geographic subdivisions smaller than a state", "examples": ["Street address", "City", "County", "Precinct", "ZIP code (except first 3 digits if population >20,000)"] },
+    { "id": 3, "category": "Dates", "examples": ["Birth date", "Admission date", "Discharge date", "Death date", "All ages over 89"], "note": "Year alone is acceptable; specific dates are not." },
+    { "id": 4, "category": "Telephone numbers", "examples": ["Office", "Home", "Mobile", "Pager"] },
+    { "id": 5, "category": "Fax numbers" },
+    { "id": 6, "category": "Email addresses" },
+    { "id": 7, "category": "Social Security numbers" },
+    { "id": 8, "category": "Medical record numbers (MRN)" },
+    { "id": 9, "category": "Health plan beneficiary numbers" },
+    { "id": 10, "category": "Account numbers", "examples": ["Billing account", "Patient account"] },
+    { "id": 11, "category": "Certificate or license numbers" },
+    { "id": 12, "category": "Vehicle identifiers and serial numbers", "examples": ["License plate", "VIN"] },
+    { "id": 13, "category": "Device identifiers and serial numbers", "examples": ["Medical device serial number", "Implant ID"] },
+    { "id": 14, "category": "Web URLs", "examples": ["Patient portal URL with identifier", "Personal website"] },
+    { "id": 15, "category": "IP addresses" },
+    { "id": 16, "category": "Biometric identifiers", "examples": ["Fingerprints", "Voice prints", "Retinal scans", "Genetic data"] },
+    { "id": 17, "category": "Full-face photographs and comparable images" },
+    { "id": 18, "category": "Any other unique identifying number, characteristic, or code", "note": "Catch-all provision: any code that could be used to re-identify the individual." }
+  ],
+  "expert_determination_alternative": {
+    "method": "Expert Determination",
+    "regulation": "45 CFR §164.514(b)(1)",
+    "description": "A qualified statistician determines that the risk of re-identification is very small. Documented methodology must accompany the determination."
+  },
+  "modern_extensions_not_in_official_18": [
+    "AI-generated transcripts containing health information",
+    "Wearable device data linked to a patient",
+    "Voice recordings tied to a patient encounter",
+    "Behavioral telemetry from patient portals",
+    "Metadata that could enable re-identification when combined with other data"
+  ]
+}
