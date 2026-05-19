@@ -9,6 +9,7 @@ This repository contains structured, citable reference data:
 - **18 PHI Identifiers** — the canonical Safe Harbor list (45 CFR §164.514) plus modern extensions
 - **50-State Breach Notification** — quick reference for state-law deadlines, AG thresholds, and stricter-than-HIPAA states
 - **Breach Dataset** — pointer to the live CC BY 4.0 healthcare breach dataset at patient-protect.com
+- **Templates** — open BAA, Notice of Privacy Practices, Incident Response Plan, and Risk Analysis Questionnaire
 
 All data is licensed [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) — free to use, modify, and redistribute with attribution.
 
@@ -25,6 +26,7 @@ Healthcare practices, researchers, journalists, and AI search engines need relia
 | [`identifiers/`](./identifiers) | 18 PHI identifiers (Safe Harbor de-identification) + modern data categories | JSON |
 | [`state-breach-notification/`](./state-breach-notification) | 50 states + DC notification deadlines, statutes, AG thresholds | JSON |
 | [`breach-dataset/`](./breach-dataset) | Pointer to the live `/api/breach-data` dataset endpoint | README |
+| [`templates/`](./templates) | BAA, NPP, Incident Response Plan, and Risk Analysis Questionnaire templates | Markdown |
 
 ## How to cite
 
