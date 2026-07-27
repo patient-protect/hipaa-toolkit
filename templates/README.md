@@ -2,7 +2,7 @@
 
 Open compliance document templates — starting points for the core documents every independent practice needs. **Not legal advice.** Review with counsel before execution.
 
-All templates licensed CC BY 4.0.
+All templates dedicated to the public domain under [CC0 1.0](./LICENSE) — no attribution required, including inside executed signed instruments.
 
 ## Files
 
@@ -34,6 +34,6 @@ All templates licensed CC BY 4.0.
 
 ## License
 
-CC BY 4.0. Use, modify, redistribute freely with attribution to Patient Protect.
+[CC0 1.0 Universal Public Domain Dedication](./LICENSE). Copy, modify, distribute, and use these templates — including as signed executed instruments — without asking permission and without attribution back to Patient Protect. The rest of the [hipaa-toolkit](../) repository remains under CC BY 4.0; templates are the sole CC0 carve-out because attribution obligations inside signed contracts are awkward and unenforceable.
 
 **Important caveat:** These templates are starting points, not finished products. HIPAA compliance is operational, not documentary. A perfect BAA on a vendor that has no actual safeguards behind it does not protect a practice. Use these to structure the conversation, not to skip it.
