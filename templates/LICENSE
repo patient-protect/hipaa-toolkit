@@ -1,0 +1,35 @@
+Creative Commons CC0 1.0 Universal Public Domain Dedication
+
+The operational templates in this directory — Business Associate
+Agreement, Notice of Privacy Practices, Incident Response Plan, and
+Risk Analysis Questionnaire — are dedicated to the public domain
+under the Creative Commons Zero (CC0) 1.0 Universal Public Domain
+Dedication.
+
+Copyright (c) 2026 Patient Protect LLC
+
+To the extent possible under law, Patient Protect LLC has waived all
+copyright and related or neighboring rights to these templates. This
+work is published from the United States.
+
+You may copy, modify, distribute, and use the templates, even for
+commercial purposes, all without asking permission and without
+attribution. Executed instances of these templates carry no
+obligation back to Patient Protect LLC.
+
+Why CC0 for these files specifically:
+
+  Business associate agreements, notices of privacy practices,
+  incident response plans, and risk analysis questionnaires are
+  operational legal instruments that get signed and circulated as
+  binding documents. Attribution obligations inside an executed
+  contract are awkward, potentially unenforceable, and would
+  discourage the practices we intend to help. Public domain
+  dedication removes that friction.
+
+The rest of the hipaa-toolkit repository (glossary, acronyms,
+identifiers, state-breach-notification, breach-dataset pointer)
+remains under CC BY 4.0. See the root LICENSE and README for the
+full split.
+
+Full CC0 legal text: https://creativecommons.org/publicdomain/zero/1.0/legalcode
